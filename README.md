@@ -80,8 +80,7 @@ Results-driven **Computer Science developer** with hands-on experience building 
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thenotzed&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8" alt="TheNotZed's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thenotzed&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="TheNotZed's Top Languages" />
+  <img src="./assets/stats.svg" alt="TheNotZed's GitHub Activity and Top Languages" width="100%" />
 </div>
 
 ---
