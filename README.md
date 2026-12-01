@@ -4,26 +4,14 @@
 
 <br />
 
-## 👨‍💻 About Me
+## About Me
 
 Results-driven **Computer Science developer** with hands-on experience building full-stack web applications, custom software solutions, and machine learning models. Skilled in **Python, ReactJS, JavaScript, C++, and PHP**, with a strong background in API integration, database management, and natural language processing.
 
-- 🚀 Proven track record of delivering **end-to-end projects** — from local government AI inquiry systems to real-time data sync desktop software
-- 🧠 Focused on **Full-Stack Web Development**, **Natural Language Processing (NLP)**, **Microservices**, **Spatial API Integration**, and **Software Architecture**
-- 🎓 Pursuing a **B.S. in Computer Science** at **Pampanga State University, Philippines** *(Expected Graduation: 2027)*
-- ⚡ Competitive programmer — competed in the **RAITE Collegiate Coding Competition** in algorithmic problem solving and dynamic programming
-
----
-
-## 🛠️ Tech Stack & Skills
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/SQL-025E8C?style=flat-square" alt="SQL" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> |
-| **Frameworks & Libraries** | <img src="https://img.shields.io/badge/ReactJS-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="ReactJS" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/BERT_(Transformers%2FNLP)-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="BERT (Transformers/NLP)" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> |
-| **Tools & Platforms** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Firestore" /> <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square" alt="Oracle DB" /> <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> |
-
-**Core Competencies:** `Full-Stack Web Development` · `Natural Language Processing (NLP)` · `Microservices` · `Spatial API Integration` · `Software Architecture`
+- Proven track record of delivering **end-to-end projects** — from local government AI inquiry systems to real-time data sync desktop software
+- Focused on **Full-Stack Web Development**, **Natural Language Processing (NLP)**, **Microservices**, **Spatial API Integration**, and **Software Architecture**
+- Pursuing a **B.S. in Computer Science** at **Pampanga State University, Philippines** *(Expected Graduation: 2027)*
+- Competitive programmer — competed in the **RAITE Collegiate Coding Competition** in algorithmic problem solving and dynamic programming
 
 ---
 
