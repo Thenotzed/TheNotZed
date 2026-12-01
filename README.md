@@ -17,44 +17,13 @@ Results-driven **Computer Science developer** with hands-on experience building 
 
 ## 🛠️ Tech Stack & Skills
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/SQL-025E8C?style=flat-square" alt="SQL" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> |
+| **Frameworks & Libraries** | <img src="https://img.shields.io/badge/ReactJS-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="ReactJS" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/BERT_(Transformers%2FNLP)-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="BERT (Transformers/NLP)" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> |
+| **Tools & Platforms** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Firestore" /> <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square" alt="Oracle DB" /> <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> |
 
-### Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/ReactJS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="ReactJS" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/BERT_(Transformers%2FNLP)-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="BERT (Transformers/NLP)" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Firestore" />
-  <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge" alt="Oracle DB" />
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-### Core Competencies
-<p>
-  <img src="https://img.shields.io/badge/Full--Stack_Web_Development-1e293b?style=for-the-badge" alt="Full-Stack Web Development" />
-  <img src="https://img.shields.io/badge/Natural_Language_Processing_(NLP)-1e293b?style=for-the-badge" alt="Natural Language Processing (NLP)" />
-  <img src="https://img.shields.io/badge/Microservices-1e293b?style=for-the-badge" alt="Microservices" />
-  <img src="https://img.shields.io/badge/Spatial_API_Integration-1e293b?style=for-the-badge" alt="Spatial API Integration" />
-  <img src="https://img.shields.io/badge/Software_Architecture-1e293b?style=for-the-badge" alt="Software Architecture" />
-</p>
+**Core Competencies:** `Full-Stack Web Development` · `Natural Language Processing (NLP)` · `Microservices` · `Spatial API Integration` · `Software Architecture`
 
 ---
 
