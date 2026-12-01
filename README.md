@@ -15,9 +15,9 @@ Results-driven **Computer Science developer** with hands-on experience building 
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🤖 Municipal Chatbot — *Machine Learning & NLP*
+### Municipal Chatbot — *Machine Learning & NLP*
 > AI-powered public inquiry chatbot built for the local government of San Fernando to streamline citizen access to information.
 
 - Fine-tuned a **BERT** NLP model on **330+ custom dataset cases** to achieve high accuracy in intent recognition across English and local-language inputs.
@@ -28,7 +28,7 @@ Results-driven **Computer Science developer** with hands-on experience building 
 
 ---
 
-### 🗺️ Hitchhikers — *Carpooling & Mapping Platform*
+### Hitchhikers — *Carpooling & Mapping Platform*
 > Dynamic ride-sharing web application connecting commuters based on shared routes.
 
 - Designed and built a dynamic web platform enabling users to connect and coordinate carpools along overlapping paths.
@@ -39,7 +39,7 @@ Results-driven **Computer Science developer** with hands-on experience building 
 
 ---
 
-### 🦷 Smilesys — *Dental Patient Management System*
+### Smilesys — *Dental Patient Management System*
 > Cross-platform desktop and mobile application for dental practices to record, manage, and sync patient records.
 
 - Developed low-level system components in **C++** and managed structured patient datasets on an **Oracle DB** with real-time data synchronization.
@@ -49,18 +49,18 @@ Results-driven **Computer Science developer** with hands-on experience building 
 
 ---
 
-## 🎓 Education & Achievements
+## Education & Achievements
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>🏫 Education</h3>
+      <h3>Education</h3>
       <strong>Bachelor of Science in Computer Science</strong><br />
       Pampanga State University, Philippines<br />
       <em>Expected Graduation: 2027</em>
     </td>
     <td valign="top" width="50%">
-      <h3>🏆 Competitions &amp; Certifications</h3>
+      <h3>Competitions &amp; Certifications</h3>
       <ul>
         <li>
           <strong>RAITE Collegiate Coding Competition</strong><br />
@@ -77,7 +77,7 @@ Results-driven **Computer Science developer** with hands-on experience building 
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thenotzed&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8" alt="TheNotZed's GitHub Stats" />
